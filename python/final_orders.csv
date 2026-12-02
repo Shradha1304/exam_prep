@@ -1,0 +1,4 @@
+,Order_ID,Customer_ID,Product,Quantity,Unit_Price,Customer_Name,City,total_sales
+0,101,C01,Laptop,2,500,Alice,Glasgow,1000
+5,106,C02,Laptop,1,500,Bob,Edinburgh,500
+3,104,C01,Monitor,2,150,Alice,Glasgow,300

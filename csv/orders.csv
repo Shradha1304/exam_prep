@@ -1,0 +1,9 @@
+Order_ID,Customer_ID,Product,Quantity,Unit_Price
+101,C01,Laptop,2,500
+102,C02,Mouse,3,20
+103,C03,Keyboard,1,45
+104,C01,Monitor,2,150
+105,C04,Mouse,5,20
+106,C02,Laptop,1,500
+106,C02,Laptop,1,500
+107,C05,Keyboard,2,45
