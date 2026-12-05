@@ -1,0 +1,11 @@
+Workout_ID,Member_ID,Workout_Type,Duration,Calories_Burned
+W1,101,Running,30,250
+W2,102,Cycling,45,350
+W3,103,Running,40,320
+W4,104,Weightlifting,50,280
+W5,105,Cycling,30,240
+W6,106,Running,60,500
+W7,107,Weightlifting,35,210
+W8,108,Cycling,50,400
+W9,101,Running,30,260
+W10,103,Cycling,45,360
